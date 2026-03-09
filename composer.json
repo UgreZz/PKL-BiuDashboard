@@ -1,0 +1,17 @@
+{
+    "name": "asus/2fa-login",
+    "autoload": {
+        "psr-4": {
+            "Asus\\2faLogin\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "UgreZz",
+            "email": "ugrasena0421@gmail.com"
+        }
+    ],
+    "require": {
+        "robthree/twofactorauth": "^3.0"
+    }
+}
